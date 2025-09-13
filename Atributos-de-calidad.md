@@ -1,0 +1,6 @@
+- Disponibilidad
+- Seguridad
+- Compatibilidad 
+- Escalabilidad
+- Interconectividad
+- Usabilidad
