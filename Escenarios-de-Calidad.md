@@ -18,3 +18,6 @@
 - **Ambiente:** En condiciones normales  
 - **Respuesta:** El sistema debe mostrar la información de forma clara y accesible  
 - **Medida:** 90% de los usuarios deben completar la tarea sin asistencia
+
+---
+- [Árbol](https://github.com/Sececo/pt1-devsoft2-la-pampara/wiki/Arbol-de-priorizaci%C3%B3n)
