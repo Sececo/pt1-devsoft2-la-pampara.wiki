@@ -1,1 +1,1 @@
-Welcome to the pt1-devsoft2-la-pampara wiki!
+https://github.com/Sececo/pt1-devsoft2-la-pampara/wiki/Plataforma-Digital-de-Atenci%C3%B3n-Ciudadana 
