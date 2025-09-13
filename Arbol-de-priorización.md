@@ -1,3 +1,13 @@
+
+
+🔴 Alta prioridad: Atributos críticos para la seguridad, operación y experiencia del usuario.
+
+🟡 Media prioridad: Importantes para la evolución y escalabilidad del sistema, pero no urgentes en la primera versión.
+
+⚪ Baja prioridad: Funcionalidad útil pero no esencial en la fase inicial; puede implementarse progresivamente.
+
+
+
 ```
 Objetivo: Garantizar una plataforma segura, funcional y preparada para escalar
 │
@@ -26,10 +36,3 @@ Objetivo: Garantizar una plataforma segura, funcional y preparada para escalar
 └── Compatibilidad ⚪
     └── Aceptación de múltiples formatos de archivo al cargar documentos escaneados
 ```
-
-
-🔴 Alta prioridad: Atributos críticos para la seguridad, operación y experiencia del usuario.
-
-🟡 Media prioridad: Importantes para la evolución y escalabilidad del sistema, pero no urgentes en la primera versión.
-
-⚪ Baja prioridad: Funcionalidad útil pero no esencial en la fase inicial; puede implementarse progresivamente.
