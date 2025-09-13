@@ -1,0 +1,6 @@
+- Durante la Alta demanda el sistema debe realizar los pagos sin errores. (Disponibilidad) ASR
+- Durante cualquier transacción el sitema debe asegurar la entrega y recepcion de los datos cifrandolos (Seguridad) ARS
+- Durante la carga de un archivp el sistmea debe aceptar los tipos permitidos y rechazar los que no (interconectividad) no ARS
+- Durante la alta demanda el sistema debe autoescalar su capacidad y brindar servicio a todos los usuarios (Escalabilida) ARS
+- Durante la conexión con otros sistemas, El sistema debe permitir la interoperabolidad sin ningun problema (Interconextividad) ARS
+- Durante todo el ciclo de uso, el sistema debe mostrarse de acuerdo al dispositivo del usuario sin errores y de forma clara. (Usabilidad) ARS
