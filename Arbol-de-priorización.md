@@ -34,5 +34,5 @@ Objetivo: Garantizar una plataforma segura, funcional y preparada para escalar
 │   └── Conexión con plataformas de autenticación y bases públicas
 │
 └── Compatibilidad ⚪
-    └── Aceptación de múltiples formatos de archivo al cargar documentos escaneados
+    └── Aceptación de múltiples formatos de archivo al cargar documentos
 ```
